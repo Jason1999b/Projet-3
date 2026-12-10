@@ -43,4 +43,4 @@ Avec un if / elif / else, affiche qui a gagné, ou égalité.
 Étape 10 : Rejouer
 Entoure le tout d'une boucle while, comme dans ton jeu du juste prix, avec un input qui demande « Rejouer ? (oui/non) ».
 
-Commit : 
+Commit : 90981ae
