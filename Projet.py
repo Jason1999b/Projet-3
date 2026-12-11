@@ -15,6 +15,20 @@ def creer_paquet():
 
 paquet = creer_paquet()
 
+def montrer_cartes(joueur):
+    for carte in joueur:
+        print(carte)
+
+
+def piocher_carte(joueur, paquet):
+    if len(paquet) > 0:
+        carte = paquet.pop(0)
+        joueur.append(carte)
+        return carte
+    else:
+        return None
+
+
 def defausser_carte(joueur, carte):
     if carte in joueur:
         joueur.remove(carte)
@@ -26,9 +40,27 @@ def distribuer_cartes(paquet):
     joueur = paquet[:5]
     adversaire = paquet[5:10]
     paquet = paquet[10:]
-    print("Cartes du joueur :", joueur)
-    print("Cartes de l'adversaire :", adversaire)
-    print("Paquet restant :", paquet)
     return paquet, joueur, adversaire
 
-distribuer_cartes(paquet)
+
+def recuperer_valeurs(main):
+    valeurs = []
+    for carte in main:
+        morceaux = carte.split(" de ")
+        valeurs.append(morceaux[0])
+    return valeurs
+
+
+def recuperer_couleurs(main):
+    couleurs = []
+    for carte in main:
+        morceaux = carte.split(" de ")
+        couleurs.append(morceaux[1])
+    return couleurs
+
+
+def compter_valeurs(valeurs):
+    compteurs = []
+    for v in valeurs:
+        compteurs.append(valeurs.count(v))
+    return compteurs
