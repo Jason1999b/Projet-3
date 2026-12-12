@@ -44,3 +44,56 @@ Avec un if / elif / else, affiche qui a gagné, ou égalité.
 Entoure le tout d'une boucle while, comme dans ton jeu du juste prix, avec un input qui demande « Rejouer ? (oui/non) ».
 
 Commit : 90981ae
+
+Claude : Demander de l'aide pour structurer l'étape 7
+
+Demande : pour l'étape 7 pourrait tu me guider sur comment je dois la structurer pour mon niveau ? utilise des notions que j'ai travaillé dans exercice.py pour que je puisse avancer dans mon projet.
+
+Gardé :
+
+    # 1. créer une liste vide positions
+    # 2. for : parcourir chaque valeur v de la liste valeurs
+        # 3. ajouter Nombre.index(v) à la liste positions
+    # 4. trier la liste positions avec .sort()
+
+    # 5. for : i parcourt range(4) (4 comparaisons pour 5 cartes)
+        # 6. if : positions[i + 1] est différent de positions[i] + 1 ?
+            # return False
+    # 7. return True (aucune erreur trouvée, donc les valeurs se suivent)
+
+
+
+    # 1. créer une liste vide compteurs
+    # 2. for : parcourir chaque valeur v de la liste valeurs
+        # 3. ajouter valeurs.count(v) à la liste compteurs
+    # 4. return la liste compteurs
+
+
+    # 1. récupérer les valeurs avec recuperer_valeurs(main)
+    # 2. récupérer les couleurs avec recuperer_couleurs(main)
+    # 3. récupérer les compteurs avec compter_valeurs(valeurs)
+    # 4. créer meme_couleur : couleurs.count(couleurs[0]) == 5
+    # 5. créer suite : le résultat de une_suite(valeurs)
+
+    # 6. if : suite ET meme_couleur ET "10" dans valeurs ET "As" dans valeurs ?
+        # return "Quinte flush royale"
+    # 7. elif : suite ET meme_couleur ?
+        # return "Quinte flush"
+    # 8. elif : compteurs.count(4) est égal à 4 ?
+        # return "Carre"
+    # 9. elif : compteurs.count(3) est égal à 3 ET compteurs.count(2) est égal à 2 ?
+        # return "Full"
+    # 10. elif : meme_couleur ?
+        # return "Couleur"
+    # 11. elif : suite ?
+        # return "Quinte"
+    # 12. elif : compteurs.count(3) est égal à 3 ?
+        # return "Brelan"
+    # 13. elif : compteurs.count(2) est égal à 4 ?
+        # return "Deux paires"
+    # 14. elif : compteurs.count(2) est égal à 2 ?
+        # return "Paire"
+    # 15. else :
+        # return "Carte haute"
+
+Commit : 
