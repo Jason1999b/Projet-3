@@ -97,3 +97,50 @@ Gardé :
         # return "Carte haute"
 
 Commit : a7f73ad
+
+
+Claude : Structure du code pour l'étape 10
+
+Demande : J'ai besoin d'aide pour l'étape 10 pourrais-tu me montrer la structure du code comme pour l'étape 7 pour que je puisse visualiser a quoi doit ressembler mon code pour l'étape 10 ?
+
+Gardé :
+   
+    # 1. créer jeu_fini = False
+    # 2. while : not jeu_fini
+    # 3. créer le paquet avec creer_paquet()
+    # 4. distribuer avec distribuer_cartes(paquet) et récupérer paquet, joueur, adversaire
+    # 5. afficher les cartes du joueur avec montrer_cartes(joueur)
+    # 6. afficher sa combinaison avec evaluer(joueur)
+    # 7. afficher les cartes de l'adversaire avec montrer_cartes(adversaire)
+    # 8. afficher sa combinaison avec evaluer(adversaire)
+    # 9. appeler annoncer_gagnant(joueur, adversaire)
+    # 10. demander avec input : "Rejouer ? (oui/non)"
+    # 11. if : la réponse est différente de "oui" ?
+        # jeu_fini = True
+
+commit : 
+
+
+Claude : Structure du code pour l'échange de cartes
+
+Demande : J'ai besoin d'aide pour echanger les cartes pourrais-tu me montrer la structure du code comme pour l'étape 7 pour que je puisse visualiser a quoi doit ressembler mon code pour echanger les cartes ?
+
+Gardé :
+
+    # 1. créer nb_echanges = 0
+    # 2. créer fini = False
+    # 3. while : not fini ET nb_echanges < 3
+    # 4. afficher les cartes numérotées (un compteur numero qui démarre à 1, += 1 dans le for)
+    # 5. demander avec int(input(...)) le numéro de la carte à échanger, ou 0 pour garder
+    # 6. if : le choix est égal à 0 ?
+            # fini = True
+    # 7. elif : le choix est plus petit que 1 OU plus grand que 5 ?
+            # print("Numéro invalide.")
+    # 8. else :
+    # 9. carte_a_jeter = joueur[choix - 1]
+    # 10. if : defausser_carte(joueur, carte_a_jeter) ?
+    # 11. nouvelle_carte = piocher_carte(joueur, paquet)
+    # 12. afficher la carte jetée et la carte piochée
+    # 13. nb_echanges += 1
+
+commit : 

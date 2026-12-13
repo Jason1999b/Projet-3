@@ -120,3 +120,64 @@ def evaluer(main):
 def resultat(main):
     combinaison = evaluer(main)
     return dictionnaire[combinaison]
+
+def annoncer_gagnant(joueur, adversaire):
+    score_joueur = resultat(joueur)
+    score_adversaire = resultat(adversaire)
+
+    if score_joueur > score_adversaire:
+        print("Tu as gagné !")
+    elif score_joueur < score_adversaire:
+        print("L'adversaire a gagné !")
+    else:
+        print("Égalité !")
+
+def echanger_cartes(joueur, paquet):
+    nb_echanges = 0
+    fini = False
+
+    while not fini and nb_echanges < 3:
+        print("Tes cartes :")
+        numero = 1
+        for carte in joueur:
+            print(str(numero) + " - " + carte)
+            numero += 1
+
+        choix = int(input("Numéro de la carte à échanger (1 à 5), ou 0 pour garder ta main : "))
+
+        if choix == 0:
+            fini = True
+        elif choix < 1 or choix > 5:
+            print("Numéro invalide.")
+        else:
+            carte_a_jeter = joueur[choix - 1]
+            if defausser_carte(joueur, carte_a_jeter):
+                nouvelle_carte = piocher_carte(joueur, paquet)
+                print("Tu as jeté : " + carte_a_jeter)
+                print("Tu as pioché : " + nouvelle_carte)
+                nb_echanges += 1
+    print("="*50)
+
+jeu_fini = False
+
+while not jeu_fini:
+    paquet = creer_paquet()
+    paquet, joueur, adversaire = distribuer_cartes(paquet)
+    
+    echanger_cartes(joueur, paquet)
+
+    print("Tes cartes finales :")
+    montrer_cartes(joueur)
+    print("Tu as : " + evaluer(joueur))
+    print("="*50)
+
+    print("Cartes de l'adversaire :")
+    montrer_cartes(adversaire)
+    print("Il a : " + evaluer(adversaire))
+    print("="*50)
+
+    annoncer_gagnant(joueur, adversaire)
+
+    reponse = input("Rejouer ? (oui/non) : ")
+    if reponse != "oui":
+        jeu_fini = True
