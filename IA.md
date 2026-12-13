@@ -118,7 +118,7 @@ Gardé :
     # 11. if : la réponse est différente de "oui" ?
         # jeu_fini = True
 
-commit : 
+commit : f8f7088
 
 
 Claude : Structure du code pour l'échange de cartes
@@ -143,4 +143,4 @@ Gardé :
     # 12. afficher la carte jetée et la carte piochée
     # 13. nb_echanges += 1
 
-commit : 
+commit : f8f7088
